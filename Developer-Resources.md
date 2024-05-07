@@ -13,6 +13,10 @@ stored on an SD card (the latter introduces some additional specifications).
 - [Radio packet](https://github.com/CarletonURocketry/telemetry-format/blob/gh-pages/radio_packet_format.pdf)
 - [Data logging](https://github.com/CarletonURocketry/telemetry-format/blob/gh-pages/data_logging_format.pdf)
 
+# Workflows
+
+Packager testing can be run locally using `make -f test.mk test`. All tests are expected to pass before a PR can be merged.
+
 <!--- Links --->
 
 [qnx-guide]: https://github.com/CarletonURocketry/qnx-guide
